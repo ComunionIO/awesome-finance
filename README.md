@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Stock Fundamentals Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/stock-fundamentals-research-mcp) – Open-source MCP server that lets AI agents read company facts, income statements, balance sheets and institutional, beneficial and insider ownership.
 
 ## Modeling, Analytics & Tools
 
